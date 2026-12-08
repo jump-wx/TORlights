@@ -10,9 +10,9 @@ FEATURES:
 
 - Checks the NWS alerts API every 10 seconds for new Tornado Warnings nationwide
 
-- Blinks red 3 times for each new warning
+- Flashes red 3 times for each new issued warning
 
-- Blinks for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuances can alert your full attention
+- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuances can alert your full attention
 
 - (The first alert after you start the program is always the long blink)
 
