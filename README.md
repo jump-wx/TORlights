@@ -50,9 +50,13 @@ Other settings are at the top of `TORlights.py`as follows:
 
 
  `POLL_SECONDS`  (10)  how often to scan the NWS 
+ 
  `BLINKS`  (3)  red blinks for a normal warning 
+ 
  `QUIET_HOURS`  (5)  hours without warnings before the next one gets a longer blink 
+ 
  `LONG_BLINK_SECONDS`  (5)  length of attention-grabbing alert 
+ 
  `DEVICES`  (`["chromalink"]`)  which Chroma device types to flash 
 
 BUILDING THE EXE:
