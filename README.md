@@ -2,7 +2,7 @@ TORLIGHTS
 
 Tornado Warning alerts for Monster Smart Lighting
 
-TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes your Chroma-connected light device red when one is issued. When alerts are not actively issued, your lights stay on a resting color of your choice.
+TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes Chroma-connected light devices red when one is issued. When alerts are not actively issued, your lights stay on a resting color of your choice.
 
 > NOTE: TORlights is a hobby program for radar tracking. This is NOT a substitute for a NOAA Weather Radio or Wireless Emergency Alerts.
 
