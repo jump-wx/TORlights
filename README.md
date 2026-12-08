@@ -6,6 +6,7 @@ TORlights scans the National Weather Service for new Tornado Warnings anywhere i
 
 > NOTE: TORlights is a hobby program for radar tracking. This is NOT a substitute for a NOAA Weather Radio or Wireless Emergency Alerts.
 
+
 FEATURES:
 
 - Checks the NWS alerts API every 10 seconds for new Tornado Warnings nationwide
@@ -17,6 +18,7 @@ FEATURES:
 - Ability to choose a resting color on first launch with it always being remembered after
 
 - Maintains control of the strip so the lights don't flash white or strobe between blinks
+
 
 REQUIREMENTS:
 
@@ -34,13 +36,17 @@ QUICK START (EXE):
 
 Keep in mind that Windows SmartScreen or antivirus software may warn about the EXE. This is a common occurence for unsigned programs built with PyInstaller.
 
+
 OPTIONS:
 
  `python TORlights.py` --- Runs the program (asks for a color the first time) 
+ 
  `python TORlights.py --test` --- Test blink
+ 
  `python TORlights.py --setcolor` --- Pick a new resting color 
 
 With the EXE run these from PowerShell in the same folder, for example `.\TORlights.exe --test`.
+
 
 SETTINGS:
 
@@ -59,6 +65,7 @@ Other settings are at the top of `TORlights.py`as follows:
  
  `DEVICES`  (`["chromalink"]`)  which Chroma device types to flash 
 
+
 BUILDING THE EXE:
 
 do
@@ -68,12 +75,14 @@ python -m PyInstaller --onefile TORlights.py
 
 The .EXE will be in the `dist` folder. Just make sure not to use `--noconsole` because the first-run color prompt needs the console.
 
+
 TROUBLESHOOTING:
 
 - NOTHING BLINKS: Check that Synapse is running and Chroma Connect is on. Run with `--test` to confirm the connection. If the device isn't detected try adding other device types such as `"keyboard"` to `DEVICES`.
 - `KeyError: 'uri'` ON STARTUP: Chroma rejected the session. Close any other copy of the program, wait ~15 seconds for the old session to expire and retry. Restarting Synapse also helps.
 - LIGHTS STROBE WHITE AFTER CLOSING: X-ing out to close the program prevents a clean shutdown. Press Ctrl+C in the window instead or wait a few seconds for the Monster app to regain control.
 - RESTING COLOR LOOKS DIM: Chroma can output less brightness than the Monster app. Raise the first number of the color toward 255 using `--setcolor`.
+
 
 
 
