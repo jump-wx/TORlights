@@ -2,7 +2,7 @@ TORLIGHTS
 
 Tornado Warning alerts for Monster Smart Lighting
 
-TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes Chroma-connected light devices red when one is issued. When alerts are not actively issued, your lights stay on a resting color of your choice.
+TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes Chroma-connected light devices red when one is issued. When alerts are not actively issued, lights stay on a set resting color.
 
 > NOTE: TORlights is a hobby program for radar tracking. This is NOT a substitute for a NOAA Weather Radio or Wireless Emergency Alerts.
 
@@ -12,11 +12,11 @@ FEATURES:
 
 - Flashes red 3 times for each new issued warning
 
-- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuances can alert your full attention
+- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuances can alert harsher
 
 - (The first alert after you start the program is always the long blink)
 
-- Choose your own resting color on first launch, it is always remembered after
+- Choose a resting color on first launch, it is always remembered after
 
 - Maintains control of the strip so the lights don't flash white or strobe between blinks
 
@@ -32,13 +32,13 @@ QUICK START (EXE):
 
 1. Make sure Razer Synapse is running and Monster Smart Lighting is enabled under Chroma Connect.
 
-2. On first launch, enter your resting color as three RGB values, for example `200 0 255` for purple. Press Enter to use the default.
+2. On first launch, enter a resting color as three RGB values, for example `200 0 255` for purple. Press Enter to use the default.
 
-Keep in mind that Windows SmartScreen or your antivirus may warn about the EXE. This is a common occurence for unsigned programs built with PyInstaller.
+Keep in mind that Windows SmartScreen or antivirus software may warn about the EXE. This is a common occurence for unsigned programs built with PyInstaller.
 
 OPTIONS:
 
- `python TORlights.py` --- Runs the program (asks for your color the first time) 
+ `python TORlights.py` --- Runs the program (asks for a color the first time) 
  `python TORlights.py --test` --- Test blink
  `python TORlights.py --setcolor` --- Pick a new resting color 
 
@@ -69,10 +69,10 @@ The .EXE will be in the `dist` folder. Just make sure not to use `--noconsole`, 
 
 TROUBLESHOOTING:
 
-- NOTHING BLINKS: Check that Synapse is running and Chroma Connect is on. Run with `--test` to confirm the connection. If your device isn't detected, try adding other device types such as `"keyboard"` to `DEVICES`.
+- NOTHING BLINKS: Check that Synapse is running and Chroma Connect is on. Run with `--test` to confirm the connection. If the device isn't detected, try adding other device types such as `"keyboard"` to `DEVICES`.
 - `KeyError: 'uri'` ON STARTUP: Chroma rejected the session. Close any other copy of the program, wait ~15 seconds for the old session to expire and retry. Restarting Synapse also helps.
 - LIGHTS STROBE WHITE AFTER CLOSING: X-ing out to close the program prevents a clean shutdown. Press Ctrl+C in the window instead, or wait a few seconds for the Monster app to regain control.
-- RESTING COLOR LOOKS DIM: Chroma can output less brightness than the Monster app. Raise the first number of your color toward 255, using `--setcolor`.
+- RESTING COLOR LOOKS DIM: Chroma can output less brightness than the Monster app. Raise the first number of the color toward 255, using `--setcolor`.
 
 
 
