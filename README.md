@@ -12,8 +12,8 @@ FEATURES:
 
 - Flashes red 3 times for each new issued warning
 
-- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuances can alert harsher
-(The first alert after you start the program is always the long blink)
+- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuance can alert harshly
+(The first alert after the program starts is always the long blink)
 - Ability to choose a resting color on first launch, with it always being remembered after
 
 - Maintains control of the strip so the lights don't flash white or strobe between blinks
