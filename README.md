@@ -2,7 +2,7 @@ TORLIGHTS
 
 Tornado Warning alerts for Monster Smart Lighting
 
-TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes Chroma-connected light devices red when one is issued. When alerts are not actively issued, lights stay on a set resting color.
+TORlights scans the National Weather Service for new Tornado Warnings anywhere in the United States and flashes Chroma-connected light devices red when one is issued. Lights stay on a set resting color when alerts are not actively issued. 
 
 > NOTE: TORlights is a hobby program for radar tracking. This is NOT a substitute for a NOAA Weather Radio or Wireless Emergency Alerts.
 
@@ -12,9 +12,9 @@ FEATURES:
 
 - Flashes red 3 times for each new issued warning
 
-- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings, so unexpected warning issuance can alert harshly
+- Flashes for 5 seconds if a warning comes after 5+ hours with no tornado warnings so unexpected warning issuance can alert harshly
 (The first alert after the program starts is always the long blink)
-- Ability to choose a resting color on first launch, with it always being remembered after
+- Ability to choose a resting color on first launch with it always being remembered after
 
 - Maintains control of the strip so the lights don't flash white or strobe between blinks
 
@@ -24,13 +24,13 @@ REQUIREMENTS:
 
 - Razer Synapse with Chroma Connect enabled
 
-- If using Monster Smart Lighting, the strip must be turned on and in Chroma Connect mode
+- If using Monster Smart Lighting the strip must be turned on and in Chroma Connect mode
 
 QUICK START (EXE):
 
 1. Make sure Razer Synapse is running and Monster Smart Lighting is enabled under Chroma Connect.
 
-2. On first launch, enter a resting color as three RGB values, for example `200 0 255` for purple. Press Enter to use the default.
+2. On first launch enter a resting color as three RGB values, for example `200 0 255` for purple. Then press Enter to use the default.
 
 Keep in mind that Windows SmartScreen or antivirus software may warn about the EXE. This is a common occurence for unsigned programs built with PyInstaller.
 
@@ -40,7 +40,7 @@ OPTIONS:
  `python TORlights.py --test` --- Test blink
  `python TORlights.py --setcolor` --- Pick a new resting color 
 
-With the EXE, run these from PowerShell in the same folder, for example `.\TORlights.exe --test`.
+With the EXE run these from PowerShell in the same folder, for example `.\TORlights.exe --test`.
 
 SETTINGS:
 
@@ -63,14 +63,14 @@ do
 python -m pip install pyinstaller requests
 python -m PyInstaller --onefile TORlights.py
 
-The .EXE will be in the `dist` folder. Just make sure not to use `--noconsole`, because the first-run color prompt needs the console.
+The .EXE will be in the `dist` folder. Just make sure not to use `--noconsole` because the first-run color prompt needs the console.
 
 TROUBLESHOOTING:
 
-- NOTHING BLINKS: Check that Synapse is running and Chroma Connect is on. Run with `--test` to confirm the connection. If the device isn't detected, try adding other device types such as `"keyboard"` to `DEVICES`.
+- NOTHING BLINKS: Check that Synapse is running and Chroma Connect is on. Run with `--test` to confirm the connection. If the device isn't detected try adding other device types such as `"keyboard"` to `DEVICES`.
 - `KeyError: 'uri'` ON STARTUP: Chroma rejected the session. Close any other copy of the program, wait ~15 seconds for the old session to expire and retry. Restarting Synapse also helps.
-- LIGHTS STROBE WHITE AFTER CLOSING: X-ing out to close the program prevents a clean shutdown. Press Ctrl+C in the window instead, or wait a few seconds for the Monster app to regain control.
-- RESTING COLOR LOOKS DIM: Chroma can output less brightness than the Monster app. Raise the first number of the color toward 255, using `--setcolor`.
+- LIGHTS STROBE WHITE AFTER CLOSING: X-ing out to close the program prevents a clean shutdown. Press Ctrl+C in the window instead or wait a few seconds for the Monster app to regain control.
+- RESTING COLOR LOOKS DIM: Chroma can output less brightness than the Monster app. Raise the first number of the color toward 255 using `--setcolor`.
 
 
 
